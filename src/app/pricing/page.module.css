@@ -1,0 +1,191 @@
+.header {
+  background-color: #ffffff;
+  border-bottom: 1px solid #e5e7eb;
+  padding: 1rem 0;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #1a1a1a;
+}
+
+.navList {
+  display: flex;
+  list-style: none;
+  gap: 2rem;
+}
+
+.navList a {
+  color: #4b5563;
+  font-weight: 500;
+}
+
+.navList a:hover {
+  color: #2563eb;
+}
+
+.content {
+  padding: 3rem 0;
+  min-height: 60vh;
+}
+
+.content h1 {
+  text-align: center;
+  margin-bottom: 1rem;
+  color: #1a1a1a;
+}
+
+.intro {
+  text-align: center;
+  font-size: 1.125rem;
+  color: #4b5563;
+  margin-bottom: 3rem;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.pricingGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+  margin-bottom: 4rem;
+}
+
+.pricingCard {
+  padding: 2rem;
+  background-color: #f9fafb;
+  border-radius: 0.5rem;
+  border: 2px solid #e5e7eb;
+  text-align: center;
+}
+
+.pricingCard h2 {
+  margin-bottom: 1.5rem;
+  color: #1a1a1a;
+}
+
+.price {
+  margin-bottom: 2rem;
+}
+
+.amount {
+  font-size: 3rem;
+  font-weight: 700;
+  color: #2563eb;
+  display: block;
+}
+
+.period {
+  font-size: 1rem;
+  color: #6b7280;
+}
+
+.featureList {
+  list-style: none;
+  margin-bottom: 2rem;
+  text-align: left;
+}
+
+.featureList li {
+  padding: 0.75rem 0;
+  padding-left: 1.5rem;
+  position: relative;
+  color: #4b5563;
+}
+
+.featureList li::before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  color: #2563eb;
+  font-weight: bold;
+}
+
+.primaryButton {
+  display: inline-block;
+  padding: 0.75rem 2rem;
+  background-color: #2563eb;
+  color: #ffffff;
+  border-radius: 0.5rem;
+  font-weight: 600;
+  transition: background-color 0.2s ease;
+  width: 100%;
+}
+
+.primaryButton:hover {
+  background-color: #1d4ed8;
+  text-decoration: none;
+  color: #ffffff;
+}
+
+.additionalInfo {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 2rem;
+  background-color: #f9fafb;
+  border-radius: 0.5rem;
+}
+
+.additionalInfo h2 {
+  margin-bottom: 1rem;
+  color: #1a1a1a;
+}
+
+.additionalInfo p {
+  color: #4b5563;
+  line-height: 1.7;
+}
+
+.footer {
+  background-color: #1a1a1a;
+  color: #ffffff;
+  padding: 2rem 0;
+  margin-top: 4rem;
+}
+
+.footer p {
+  text-align: center;
+  margin-bottom: 1rem;
+  color: #9ca3af;
+}
+
+.footerNav {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.footerNav a {
+  color: #d1d5db;
+}
+
+.footerNav a:hover {
+  color: #ffffff;
+}
+
+@media (max-width: 768px) {
+  .nav {
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .navList {
+    flex-direction: column;
+    gap: 0.75rem;
+    text-align: center;
+  }
+
+  .pricingGrid {
+    grid-template-columns: 1fr;
+  }
+}

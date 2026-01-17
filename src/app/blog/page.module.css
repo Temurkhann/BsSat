@@ -1,0 +1,151 @@
+.header {
+  background-color: #ffffff;
+  border-bottom: 1px solid #e5e7eb;
+  padding: 1rem 0;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #1a1a1a;
+}
+
+.navList {
+  display: flex;
+  list-style: none;
+  gap: 2rem;
+}
+
+.navList a {
+  color: #4b5563;
+  font-weight: 500;
+}
+
+.navList a:hover {
+  color: #2563eb;
+}
+
+.content {
+  padding: 3rem 0;
+  min-height: 60vh;
+}
+
+.content h1 {
+  margin-bottom: 1rem;
+  color: #1a1a1a;
+}
+
+.intro {
+  font-size: 1.125rem;
+  color: #4b5563;
+  margin-bottom: 3rem;
+}
+
+.blogGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+  margin-bottom: 3rem;
+}
+
+.blogCard {
+  padding: 2rem;
+  background-color: #f9fafb;
+  border-radius: 0.5rem;
+  border: 1px solid #e5e7eb;
+}
+
+.blogCard h2 {
+  margin-bottom: 0.5rem;
+}
+
+.blogCard h2 a {
+  color: #1a1a1a;
+}
+
+.blogCard h2 a:hover {
+  color: #2563eb;
+}
+
+.meta {
+  font-size: 0.875rem;
+  color: #6b7280;
+  margin-bottom: 1rem;
+}
+
+.blogCard p {
+  color: #4b5563;
+  margin-bottom: 1rem;
+  line-height: 1.7;
+}
+
+.readMore {
+  color: #2563eb;
+  font-weight: 600;
+  display: inline-block;
+}
+
+.readMore:hover {
+  text-decoration: none;
+}
+
+.note {
+  text-align: center;
+  color: #6b7280;
+  font-style: italic;
+  padding: 2rem;
+  background-color: #f9fafb;
+  border-radius: 0.5rem;
+}
+
+.footer {
+  background-color: #1a1a1a;
+  color: #ffffff;
+  padding: 2rem 0;
+  margin-top: 4rem;
+}
+
+.footer p {
+  text-align: center;
+  margin-bottom: 1rem;
+  color: #9ca3af;
+}
+
+.footerNav {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.footerNav a {
+  color: #d1d5db;
+}
+
+.footerNav a:hover {
+  color: #ffffff;
+}
+
+@media (max-width: 768px) {
+  .nav {
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .navList {
+    flex-direction: column;
+    gap: 0.75rem;
+    text-align: center;
+  }
+
+  .blogGrid {
+    grid-template-columns: 1fr;
+  }
+}
